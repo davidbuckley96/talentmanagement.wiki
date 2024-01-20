@@ -61,12 +61,13 @@ AWS_S3_CUSTOM_DOMAIN = config('AWS_S3_CUSTOM_DOMAIN')
 Lastly, because of maintenance costs, I eventually had to revert to the SQLite database and local static files storage, but to change it, it is only needed to create another S3 bucket, another PostgreSQL database, run the migrations, add the path to the bucket's ```staticfiles```, change ```DEBUG``` to ```True``` and deploy it to the host of choice.
 <br><br>
 ## How to run locally
-1. Clone this repository <br>
-2. ```cd``` to the project folder and use ```pip install virtualenv``` <br>
-3. ```virtualenv myenv```, then ```myenv\scripts\activate``` <br>
-4. ```pip install -r requirements.txt``` <br>
-5. Create a ```.env``` file on the root directory <br>
-6. Copy the following code and paste inside ```.env``` (replacing the ```EMAIL_HOST_USER``` and ```EMAIL_HOST_PASSWORD``` to valid credentials if you want to test the email sending functionality): <br>
+1. **Clone this repository** <br>
+Open your terminal and create a folder to hold the project with ```mkdir folder_name```. use ```cd folder_name``` and type ```git init```. Copy ```git clone https://github.com/davidbuckley96/talentmanagement.git```. Then, ```cd talentmanagement```.
+2. ***Inside the project folder, use ```pip install virtualenv```*** <br>
+3. ***Type ```virtualenv myenv```, then ```myenv\scripts\activate```, and ```pip install -r requirements.txt```*** <br>
+4. ***Open your python interpreter and type again ```myenv\scripts\activate```***<br>
+5. ***Create a ```.env``` file on the root directory*** <br>
+6. ***Copy the code below and paste it all inside ```.env``` (variables like ```EMAIL_HOST_USER``` and ```EMAIL_HOST_PASSWORD``` should be changed to valid email credentials if you want to test the email sending functionality):*** <br>
 ```
 SECRET_KEY=random-secret-key-value
 EMAIL_HOST_USER=your-address@email.com
@@ -78,8 +79,8 @@ AWS_DEFAULT_ACL=None
 AWS_S3_CUSTOM_DOMAIN=aws.amazon.com
 ALLOWED_HOSTS=*
 ```
-7. Run migrations with ```python manage.py migrate``` <br>
-8. Start the server in localhost with ```python manage.py runserver``` <br>
+7. ***Run migrations with ```python manage.py migrate```*** <br>
+8. ***Start the server in localhost with ```python manage.py runserver```*** <br>
 
 
 
