@@ -109,6 +109,10 @@ ALLOWED_HOSTS=*
 ```
 7. ***Run migrations with ```python manage.py migrate```*** <br>
 8. ***Start the server in localhost with ```python manage.py runserver```*** <br>
+<br><br><br><br>
+Feel free to use this project as a study source, but not for commercial purposes.
+<br><br>David Buckley
+<br>January/2024
 
 <br><br><br>
 ***If you have any questions or suggestions, please reach me out at ```davidbuckley12345@gmail.com```!***
